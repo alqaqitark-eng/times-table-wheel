@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1000" viewBox="0 0 1500 1000"><defs><linearGradient id="w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eee6da"/><stop offset="1" stop-color="#ddd2c1"/></linearGradient><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b08a58"/><stop offset="1" stop-color="#8e6c40"/></linearGradient></defs><rect width="1500" height="1000" fill="url(#w)"/><circle cx="400" cy="480" r="360" fill="#16202c"/>
+<circle cx="400" cy="480" r="358.2" fill="none" stroke="#000" stroke-opacity="0.35" stroke-width="3.6"/>
+<line x1="417.77" y1="194.71" x2="435.47" y2="196.37" stroke="#f3e5c8" stroke-opacity="0.78" stroke-width="1.81" stroke-linecap="round"/>
+<line x1="435.47" y1="196.37" x2="470.40" y2="202.96" stroke="#f3e5c8" stroke-opacity="0.78" stroke-width="1.81" stroke-linecap="round"/>
+<line x1="470.40" y1="202.96" x2="536.46" y2="228.83" stroke="#f3e5c8" stroke-opacity="0.78" stroke-width="1.81" stroke-linecap="round"/>
+<line x1="536.46" y1="228.83" x2="639.81" y2="324.44" stroke="#f3e5c8" stroke-opacity="0.78" stroke-width="1.81" stroke-linecap="round"/>
+<line x1="639.81" y1="324.44" x2="661.01" y2="596.53" stroke="#f3e5c8" stroke-opacity="0.78" stroke-width="1.81" stroke-linecap="round"/>
+<line x1="661.01" y1="596.53" x2="187.18" y2="670.82" stroke="#f3e5c8" stroke-opacity="0.78" stroke-width="1.81" stroke-linecap="round"/>
+<line x1="187.18" y1="670.82" x2="684.15" y2="511.06" stroke="#f3e5c8" stroke-opacity="0.78" stroke-width="1.81" stroke-linecap="round"/>
+<circle cx="400.00" cy="194.16" r="3.06" fill="#d1ad57"/>
+<circle cx="417.77" cy="194.71" r="2.09" fill="#d1ad57"/>
+<circle cx="435.47" cy="196.37" r="2.09" fill="#d1ad57"/>
+<circle cx="453.04" cy="199.12" r="2.09" fill="#d1ad57"/>
+<circle cx="470.40" cy="202.96" r="2.09" fill="#d1ad57"/>
+<circle cx="487.48" cy="207.88" r="3.06" fill="#d1ad57"/>
+<circle cx="504.23" cy="213.84" r="2.09" fill="#d1ad57"/>
+<circle cx="520.58" cy="220.84" r="2.09" fill="#d1ad57"/>
+<circle cx="536.46" cy="228.83" r="2.09" fill="#d1ad57"/>
+<circle cx="551.81" cy="237.80" r="2.09" fill="#d1ad57"/>
+<circle cx="566.57" cy="247.71" r="3.06" fill="#d1ad57"/>
+<circle cx="580.69" cy="258.51" r="2.09" fill="#d1ad57"/>
+<circle cx="594.11" cy="270.18" r="2.09" fill="#d1ad57"/>
+<circle cx="606.78" cy="282.65" r="2.09" fill="#d1ad57"/>
+<circle cx="618.65" cy="295.89" r="2.09" fill="#d1ad57"/>
+<circle cx="629.67" cy="309.84" r="3.06" fill="#d1ad57"/>
+<circle cx="639.81" cy="324.44" r="2.09" fill="#d1ad57"/>
+<circle cx="649.01" cy="339.65" r="2.09" fill="#d1ad57"/>
+<circle cx="657.26" cy="355.41" r="2.09" fill="#d1ad57"/>
+<circle cx="664.51" cy="371.64" r="2.09" fill="#d1ad57"/>
+<circle cx="670.73" cy="388.30" r="3.06" fill="#d1ad57"/>
+<circle cx="675.91" cy="405.30" r="2.09" fill="#d1ad57"/>
+<circle cx="680.02" cy="422.60" r="2.09" fill="#d1ad57"/>
+<circle cx="683.04" cy="440.12" r="2.09" fill="#d1ad57"/>
+<circle cx="684.98" cy="457.79" r="2.09" fill="#d1ad57"/>
+<circle cx="685.81" cy="475.55" r="3.06" fill="#d1ad57"/>
+<circle cx="685.53" cy="493.33" r="2.09" fill="#d1ad57"/>
+<circle cx="684.15" cy="511.06" r="2.09" fill="#d1ad57"/>
+<circle cx="681.67" cy="528.66" r="2.09" fill="#d1ad57"/>
+<circle cx="678.10" cy="546.08" r="2.09" fill="#d1ad57"/>
+<circle cx="673.45" cy="563.24" r="3.06" fill="#d1ad57"/>
+<circle cx="667.75" cy="580.08" r="2.09" fill="#d1ad57"/>
+<circle cx="661.01" cy="596.53" r="2.09" fill="#d1ad57"/>
+<circle cx="653.26" cy="612.53" r="2.09" fill="#d1ad57"/>
+<circle cx="644.53" cy="628.02" r="2.09" fill="#d1ad57"/>
+<circle cx="634.85" cy="642.94" r="3.06" fill="#d1ad57"/>
+<circle cx="624.27" cy="657.22" r="2.09" fill="#d1ad57"/>
+<circle cx="612.82" cy="670.82" r="2.09" fill="#d1ad57"/>
+<circle cx="600.54" cy="683.69" r="2.09" fill="#d1ad57"/>
+<circle cx="587.49" cy="695.76" r="2.09" fill="#d1ad57"/>
+<circle cx="573.71" cy="707.00" r="3.06" fill="#d1ad57"/>
+<circle cx="559.27" cy="717.36" r="2.09" fill="#d1ad57"/>
+<circle cx="544.20" cy="726.80" r="2.09" fill="#d1ad57"/>
+<circle cx="528.58" cy="735.29" r="2.09" fill="#d1ad57"/>
+<circle cx="512.46" cy="742.79" r="2.09" fill="#d1ad57"/>
+<circle cx="495.90" cy="749.27" r="3.06" fill="#d1ad57"/>
+<circle cx="478.98" cy="754.71" r="2.09" fill="#d1ad57"/>
+<circle cx="461.75" cy="759.09" r="2.09" fill="#d1ad57"/>
+<circle cx="444.28" cy="762.39" r="2.09" fill="#d1ad57"/>
+<circle cx="426.63" cy="764.60" r="2.09" fill="#d1ad57"/>
+<circle cx="408.89" cy="765.70" r="3.06" fill="#d1ad57"/>
+<circle cx="391.11" cy="765.70" r="2.09" fill="#d1ad57"/>
+<circle cx="373.37" cy="764.60" r="2.09" fill="#d1ad57"/>
+<circle cx="355.72" cy="762.39" r="2.09" fill="#d1ad57"/>
+<circle cx="338.25" cy="759.09" r="2.09" fill="#d1ad57"/>
+<circle cx="321.02" cy="754.71" r="3.06" fill="#d1ad57"/>
+<circle cx="304.10" cy="749.27" r="2.09" fill="#d1ad57"/>
+<circle cx="287.54" cy="742.79" r="2.09" fill="#d1ad57"/>
+<circle cx="271.42" cy="735.29" r="2.09" fill="#d1ad57"/>
+<circle cx="255.80" cy="726.80" r="2.09" fill="#d1ad57"/>
+<circle cx="240.73" cy="717.36" r="3.06" fill="#d1ad57"/>
+<circle cx="226.29" cy="707.00" r="2.09" fill="#d1ad57"/>
+<circle cx="212.51" cy="695.76" r="2.09" fill="#d1ad57"/>
+<circle cx="199.46" cy="683.69" r="2.09" fill="#d1ad57"/>
+<circle cx="187.18" cy="670.82" r="2.09" fill="#d1ad57"/>
+<circle cx="175.73" cy="657.22" r="3.06" fill="#d1ad57"/>
+<circle cx="165.15" cy="642.94" r="2.09" fill="#d1ad57"/>
+<circle cx="155.47" cy="628.02" r="2.09" fill="#d1ad57"/>
+<circle cx="146.74" cy="612.53" r="2.09" fill="#d1ad57"/>
+<circle cx="138.99" cy="596.53" r="2.09" fill="#d1ad57"/>
+<circle cx="132.25" cy="580.08" r="3.06" fill="#d1ad57"/>
+<circle cx="126.55" cy="563.24" r="2.09" fill="#d1ad57"/>
+<circle cx="121.90" cy="546.08" r="2.09" fill="#d1ad57"/>
+<circle cx="118.33" cy="528.66" r="2.09" fill="#d1ad57"/>
+<circle cx="115.85" cy="511.06" r="2.09" fill="#d1ad57"/>
+<circle cx="114.47" cy="493.33" r="3.06" fill="#d1ad57"/>
+<circle cx="114.19" cy="475.55" r="2.09" fill="#d1ad57"/>
+<circle cx="115.02" cy="457.79" r="2.09" fill="#d1ad57"/>
+<circle cx="116.96" cy="440.12" r="2.09" fill="#d1ad57"/>
+<circle cx="119.98" cy="422.60" r="2.09" fill="#d1ad57"/>
+<circle cx="124.09" cy="405.30" r="3.06" fill="#d1ad57"/>
+<circle cx="129.27" cy="388.30" r="2.09" fill="#d1ad57"/>
+<circle cx="135.49" cy="371.64" r="2.09" fill="#d1ad57"/>
+<circle cx="142.74" cy="355.41" r="2.09" fill="#d1ad57"/>
+<circle cx="150.99" cy="339.65" r="2.09" fill="#d1ad57"/>
+<circle cx="160.19" cy="324.44" r="3.06" fill="#d1ad57"/>
+<circle cx="170.33" cy="309.84" r="2.09" fill="#d1ad57"/>
+<circle cx="181.35" cy="295.89" r="2.09" fill="#d1ad57"/>
+<circle cx="193.22" cy="282.65" r="2.09" fill="#d1ad57"/>
+<circle cx="205.89" cy="270.18" r="2.09" fill="#d1ad57"/>
+<circle cx="219.31" cy="258.51" r="3.06" fill="#d1ad57"/>
+<circle cx="233.43" cy="247.71" r="2.09" fill="#d1ad57"/>
+<circle cx="248.19" cy="237.80" r="2.09" fill="#d1ad57"/>
+<circle cx="263.54" cy="228.83" r="2.09" fill="#d1ad57"/>
+<circle cx="279.42" cy="220.84" r="2.09" fill="#d1ad57"/>
+<circle cx="295.77" cy="213.84" r="3.06" fill="#d1ad57"/>
+<circle cx="312.52" cy="207.88" r="2.09" fill="#d1ad57"/>
+<circle cx="329.60" cy="202.96" r="2.09" fill="#d1ad57"/>
+<circle cx="346.96" cy="199.12" r="2.09" fill="#d1ad57"/>
+<circle cx="364.53" cy="196.37" r="2.09" fill="#d1ad57"/>
+<circle cx="382.23" cy="194.71" r="3.06" fill="#d1ad57"/><line x1="684.1" y1="511.1" x2="338.3" y2="759.1" stroke="#e0824f" stroke-width="5" stroke-linecap="round"/><path d="M338.3,759.1 L520.6,220.8" stroke="#9fb7d0" stroke-width="3.5" stroke-dasharray="14 10" fill="none"/><circle cx="684.1" cy="511.1" r="12" fill="none" stroke="#fff" stroke-width="3"/><circle cx="338.3" cy="759.1" r="12" fill="none" stroke="#fff" stroke-width="3"/><circle cx="520.6" cy="220.8" r="12" fill="none" stroke="#fff" stroke-width="3"/><text x="664.1477788759047" y="555.0571305804319" font-family="DejaVu Sans" font-size="28" fill="#f3e5c8" text-anchor="end" >pin 27</text><text x="364.253465766242" y="739.0911519739016" font-family="DejaVu Sans" font-size="28" fill="#f3e5c8" text-anchor="start" >pin 54</text><text x="546.5773255646199" y="254.83670367954556" font-family="DejaVu Sans" font-size="28" fill="#f3e5c8" text-anchor="start" >pin 7</text><text x="800" y="140" font-family="DejaVu Sans" font-size="40" fill="#3d3328" text-anchor="start" font-weight="bold">One stitch: task number 8</text><text x="800" y="215" font-family="DejaVu Sans" font-size="29" fill="#3d3328" text-anchor="start" >1. The thread is wrapped round pin 27.</text><text x="800" y="267" font-family="DejaVu Sans" font-size="29" fill="#3d3328" text-anchor="start" >   Task 7 left it there.</text><text x="800" y="319" font-family="DejaVu Sans" font-size="29" fill="#3d3328" text-anchor="start" >2. Double 27: 54. Pull the thread taut</text><text x="800" y="371" font-family="DejaVu Sans" font-size="29" fill="#3d3328" text-anchor="start" >   across the face to pin 54 (solid copper).</text><text x="800" y="423" font-family="DejaVu Sans" font-size="29" fill="#3d3328" text-anchor="start" >3. Loop it once round pin 54. Let go.</text><text x="800" y="475" font-family="DejaVu Sans" font-size="29" fill="#3d3328" text-anchor="start" >   That is the whole stitch.</text><text x="800" y="527" font-family="DejaVu Sans" font-size="29" fill="#3d3328" text-anchor="start" >4. The thread now rests on pin 54.</text><text x="800" y="579" font-family="DejaVu Sans" font-size="29" fill="#3d3328" text-anchor="start" >   Next time: 54 x 2 = 108, minus 101 = 7.</text><text x="800" y="631" font-family="DejaVu Sans" font-size="29" fill="#3d3328" text-anchor="start" >   Dashed blue shows that next stitch.</text><text x="800" y="683" font-family="DejaVu Sans" font-size="29" fill="#3d3328" text-anchor="start" ></text><text x="800" y="735" font-family="DejaVu Sans" font-size="29" fill="#3d3328" text-anchor="start" >Count past 100 and carry on from 0.</text><text x="750.0" y="964" font-family="DejaVu Sans" font-size="26" fill="#6a5e4d" text-anchor="middle" >Rule for the whole board: from the pin you are on, go to its double, counting round a ring of 101 pins.</text></svg>
